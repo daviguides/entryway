@@ -1,6 +1,9 @@
 #!/bin/bash
 # Outputs instruction for Claude to load Arché Universal Principles
 
+# Sessions running another posture (e.g. realm_load) opt out
+[ -n "${ENTRYWAY_SKIP_ARCHE:-}" ] && exit 0
+
 cat << 'EOF'
 ---
 description: Load Arché Universal Principles
